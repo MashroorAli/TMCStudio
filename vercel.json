@@ -1,0 +1,7 @@
+{
+  "buildCommand": "",
+  "rewrites": [
+    { "source": "/api/generate", "destination": "/api/generate" },
+    { "source": "/api/generate-carousel", "destination": "/api/generate-carousel" }
+  ]
+}
